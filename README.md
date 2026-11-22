@@ -1,4 +1,4 @@
-# Zakariae Cherradi
+﻿# Zakariae Cherradi
 
 **AI / ML software engineer** · Tangier, Morocco
 
@@ -28,5 +28,7 @@ Currently a full-stack developer at FoliaTech (Nov 2023 –), where I built **Do
 
 ## Elsewhere
 
+- Site — [zcherradi2.github.io](https://zcherradi2.github.io)
 - LinkedIn — [linkedin.com/in/zcherradi](https://www.linkedin.com/in/zcherradi)
 - Email — zcherradi2@gmail.com
+
