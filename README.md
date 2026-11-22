@@ -12,6 +12,8 @@ Currently a full-stack developer at FoliaTech (Nov 2023 –), where I built **Do
 
 48 C# source files, ~13,100 lines, **141 xUnit tests**. The repository is private while I finish the release — ask me for a walkthrough.
 
+**[Watch the 40-second demo](https://zcherradi2.github.io/assets/computah-demo.mp4)** - or read the [five-minute walkthrough](https://github.com/zcherradi2/Computah/blob/master/docs/DEMO.md) script.
+
 ## Repositories worth a look
 
 | Repository | What it is |
@@ -31,4 +33,5 @@ Currently a full-stack developer at FoliaTech (Nov 2023 –), where I built **Do
 - Site — [zcherradi2.github.io](https://zcherradi2.github.io)
 - LinkedIn — [linkedin.com/in/zcherradi](https://www.linkedin.com/in/zcherradi)
 - Email — zcherradi2@gmail.com
+
 
