@@ -4,7 +4,7 @@
 
 I build the model and the software around it: Python and PyTorch for the machine learning, C#/.NET and Angular for the systems it has to live in.
 
-Currently a full-stack developer at FoliaTech (Nov 2023 –), where I built **DocumentAI**: an OCR + LLM pipeline that pulls header fields and line items out of French construction invoices at **0.885 field-weighted accuracy** on held-out documents, plus the line-detection classifier behind it — trained on 203 annotated documents, it cut LLM calls per document by roughly 65%.
+Currently a full-stack developer at FoliaTech (Nov 2023 –), where I built the **invoice extraction pipeline**: an OCR + LLM system that pulls header fields and line items out of French construction invoices at **0.885 field-weighted accuracy** on held-out documents, plus the line-detection classifier behind it — trained on 203 annotated documents, it cut LLM calls per document by roughly 65%.
 
 ## What I am building now
 
