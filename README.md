@@ -4,8 +4,6 @@
 
 I build the model and the software around it: Python and PyTorch for the machine learning, C#/.NET and Angular for the systems it has to live in.
 
-Currently a full-stack developer at FoliaTech (Nov 2023 –), where I built the **invoice extraction pipeline**: an OCR + LLM system that pulls header fields and line items out of French construction invoices at **0.885 field-weighted accuracy** on held-out documents, plus the line-detection classifier behind it — trained on 203 annotated documents, it cut LLM calls per document by roughly 65%.
-
 ## What I am building now
 
 **Computah** — a Windows AI desktop agent in C# 13 / .NET 10 / WPF. A hotkey captures the screen and the app under the pointer, sends it to an LLM coding agent, and lets the answer act: point at things, frame them, open a file at the exact line, drive the mouse and keyboard through `SendInput`. Local speech-to-text with whisper.cpp, remote control over a Telegram bot, and a safety layer that risk-scores every shell command and logs every action.
