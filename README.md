@@ -28,7 +28,6 @@ I build the model and the software around it: Python and PyTorch for the machine
 
 ## Elsewhere
 
-- Selected work — [github.com/zcherradi2/showcase](https://github.com/zcherradi2/showcase) (each project in one line)
 - Site — [zcherradi2.github.io](https://zcherradi2.github.io)
 - Invoice extraction, measured on two documents — [case study](https://zcherradi2.github.io/case-study.html)
 - LinkedIn — [linkedin.com/in/zcherradi](https://www.linkedin.com/in/zcherradi)
