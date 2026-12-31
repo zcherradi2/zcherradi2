@@ -1,36 +1,32 @@
-﻿# Zakariae Cherradi
+# Zakariae Cherradi
 
-**AI / ML software engineer** · Tangier, Morocco
+**AI engineer: LLM agents, evaluation, and the software around them** · Tangier, Morocco (GMT+1)
 
-I build the model and the software around it: Python and PyTorch for the machine learning, C#/.NET and Angular for the systems it has to live in.
+I design AI agents, measure whether they really work, and ship them as finished products.
 
-## What I am building now
+## Computah
 
-**Computah** — a Windows AI desktop agent in C# 13 / .NET 10 / WPF. A hotkey captures the screen and the app under the pointer, sends it to an LLM coding agent, and lets the answer act: point at things, frame them, open a file at the exact line, drive the mouse and keyboard through `SendInput`. Local speech-to-text with whisper.cpp, remote control over a Telegram bot, and a safety layer that risk-scores every shell command and logs every action.
+[Computah](https://github.com/zcherradi2/Computah) is an open-source AI agent for the Windows desktop. Press a key in any app and ask: it sees your screen, points at things on it, and can use the mouse, keyboard, files and a browser for you.
 
-48 C# source files, ~13,100 lines, **141 xUnit tests**. The repository is private while I finish the release — ask me for a walkthrough.
+- **Works with** Anthropic, DeepSeek and any OpenAI-compatible model, including local ones
+- **Safety:** by default, risky commands and sensitive actions ask first; file edits can be undone
+- **Evaluation:** prompt changes are tested over repeated runs before they ship
+- **Built with** C#, .NET 10 and WPF, with about 2,500 automated test cases
 
-**[Watch the 40-second demo](https://zcherradi2.github.io/assets/computah-demo.mp4)** - or read the [five-minute walkthrough](https://github.com/zcherradi2/Computah/blob/master/docs/DEMO.md) script.
+**[Watch the unedited 17-minute demo](https://youtu.be/sOeO_ZwVpJg)**
 
-## Repositories worth a look
+## Other work
 
 | Repository | What it is |
 |---|---|
-| [StoreManagement](https://github.com/zcherradi2/StoreManagement) | Laravel API + Next.js 15 dashboard for retail inventory and documents |
-| [LinodeApiManager](https://github.com/zcherradi2/LinodeApiManager) | Flask wrapper over Linode's REST API v4, with a PHP panel and a systemd setup |
-| [personal-python-module](https://github.com/zcherradi2/personal-python-module) | pip-installable helpers I stopped rewriting: thread pools, shared counters, file writers |
-| [EngDetector](https://github.com/zcherradi2/EngDetector) | English detection from a letter-frequency table and a Beta fit — no model, no corpus |
-| [emailBird](https://github.com/zcherradi2/emailBird) | SMTP account, template and status manager in plain Python |
+| [StoreManagement](https://github.com/zcherradi2/StoreManagement) | Retail inventory and documents: Laravel API and Next.js dashboard |
+| [LinodeApiManager](https://github.com/zcherradi2/LinodeApiManager) | Flask service over Linode's REST API, with a PHP panel |
+| [EngDetector](https://github.com/zcherradi2/EngDetector) | English detection from letter frequencies, with no model |
 
-## Tools I reach for
+## Tools
 
-`Python` `PyTorch` `scikit-learn` `pandas` `Hugging Face Transformers` `PEFT / LoRA` `docTR` `C#` `.NET` `ASP.NET Core` `Entity Framework` `Angular` `TypeScript` `SQL Server` `SQLite` `Docker` `CI/CD` `Git` `Linux` `Playwright`
+Python, PyTorch, Hugging Face, scikit-learn, ONNX, C#, .NET, ASP.NET Core, Angular, React, TypeScript, SQL Server, Docker
 
-## Elsewhere
+## Contact
 
-- Site — [zcherradi2.github.io](https://zcherradi2.github.io)
-- Invoice extraction, measured on two documents — [case study](https://zcherradi2.github.io/case-study.html)
-- LinkedIn — [linkedin.com/in/zcherradi](https://www.linkedin.com/in/zcherradi)
-- Email — zcherradi2@gmail.com
-
-
+[Site](https://zcherradi2.github.io) · [LinkedIn](https://www.linkedin.com/in/zcherradi) · zcherradi2@gmail.com
